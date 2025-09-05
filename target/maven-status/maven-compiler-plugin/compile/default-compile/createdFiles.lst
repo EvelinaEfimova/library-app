@@ -1,0 +1,8 @@
+com/example/demo/library/model/Book.class
+com/example/demo/library/web/BookController.class
+com/example/demo/library/repo/AuthorRepository.class
+com/example/demo/library/repo/BookRepository.class
+com/example/demo/LibraryAppApplication.class
+com/example/demo/library/web/NotFoundException.class
+com/example/demo/library/dto/BookRequest.class
+com/example/demo/library/model/Author.class
